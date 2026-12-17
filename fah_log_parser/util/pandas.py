@@ -47,7 +47,7 @@ def _parse_log(project_data_path: str, path: str) -> Optional[ResultRow]:
         project_data_path,
         r"(?P<run>[0-9]+)",
         r"(?P<clone>[0-9]+)",
-        r"(?P<gen>[0-9])",
+        r"(?P<gen>[0-9]+)",
     )
 
     match = re.search(regex, path)
